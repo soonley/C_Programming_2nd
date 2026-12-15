@@ -12,3 +12,17 @@ int power(int x, int n)
     else
         return x * power(x, n - 1);
 }
+
+int main(void)
+{
+    printf("the power: ");
+    int n;
+    scanf("%d", &d);
+    printf("enter the base: ");
+    int x;
+    scanf("%d", &x);
+
+    printf("The result: \n", power(x, n));
+
+    return 0;
+}
